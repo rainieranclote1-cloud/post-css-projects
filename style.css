@@ -1,0 +1,244 @@
+* {
+    font-family: Roboto, sans-serif;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    max-width: auto;
+}
+
+.container, .footer {
+    background-color: #1F2937;
+    flex: 1 0 auto;
+
+}
+
+.container {
+    padding: 4px 120px 112px 120px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    flex: 0 0 auto;
+    align-items: center;
+    margin-bottom: 85px;
+    
+    
+}
+
+.left-links {
+    font-weight: 600;
+    
+    font-size: 24px;
+    color: #F9FAF8;
+    
+}
+
+
+.right-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 52px;
+    font-size: 18px;
+    color: #E5E7EB;
+    
+    
+
+}
+
+.definition {
+    
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+
+}
+
+ul {
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.main-text {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+    padding: auto;
+}
+
+.secondary-text {
+    font-size: 18px;
+    color: #E5E7EB;
+    word-spacing: 3px;
+    padding: auto;
+}
+
+.button1, .button2 {
+    background: #3882F6;
+    color: white;
+    border-radius: 6px;
+    padding: 6px 30px;
+    
+}
+
+.button1 {
+    margin-top: 8px;
+}
+.def-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    margin: auto;
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    
+}
+
+.image {
+    max-width: 480px;
+    height: auto;
+    display: flex;
+    flex: auto;
+    margin: 0
+    
+    
+    
+}
+
+.img-container {
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+/* OVERALL HEADER LAYOUT */
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 32px;
+    gap: auto;
+    margin: 0;
+}
+
+.special {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+
+}
+
+
+
+.engi-types {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    min-width: auto;
+    flex: 0 1 auto;
+    margin: 0;
+    
+}
+
+.indiv-engi {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0;
+    flex: 0 1 auto;
+    text-align: center;
+    
+}
+
+.images {
+    border: 4px solid #3882F6;
+    border-radius: 12px;
+    width: 150px;
+    height: 175px;
+    display: flex;
+    align-items: center;
+}
+
+/* Engineering Specializations */
+
+.quote {
+    background: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 120px;
+
+}
+
+.quotation {
+    color: #1F2937;
+    font-weight: 300;
+    font-size: 36px;
+    font-style: italic;
+    text-align: justify;
+
+}
+
+.author {
+    display: flex;
+    justify-content: flex-end;
+    font-weight: 400;
+}
+
+/* Quote */
+
+.action {
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+
+}
+.interface {
+    background-color: #3882F6;
+    color: white;
+    display: flex;
+    padding: 8px 12px;
+    border-radius: 5px;
+    flex: 1 1 auto;
+
+}
+
+.call-to-action {
+    color: white;
+}
+
+.button2 {
+    border: 1px solid white;
+    padding: 6px 28px 6px 28px;
+    margin: 26px;
+}
+.footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    align-items: center;
+    color: white;
+
+}
